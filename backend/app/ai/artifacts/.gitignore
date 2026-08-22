@@ -1,0 +1,3 @@
+# Local model artifacts are generated/retrieved during development and should not be committed.
+*
+!.gitignore

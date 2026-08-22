@@ -1,0 +1,55 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# FastAPI/runtime
+*.log
+backend/logs/
+backend/tmp/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.next/
+.npm/
+*.tsbuildinfo
+
+# IDE / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Uploaded evidence must never be committed
+storage/evidence/*
+!storage/evidence/.gitignore
+
+# Local AI artifacts and generated datasets
+backend/app/ai/artifacts/*
+!backend/app/ai/artifacts/.gitignore
+*.joblib
+*.pkl
+*.onnx
+*.pt
+*.bin
